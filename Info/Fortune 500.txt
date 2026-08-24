@@ -1,0 +1,2423 @@
+1.    
+Walmart WMT, 0.84 %
+Bentonville, AR
+General Merchandisers
+
+2.    
+Exxon Mobil XOM, 0.06 %
+Irving, TX
+Petroleum Refining
+
+3.    
+Chevron CVX, -0.27 %
+San Ramon, CA
+Petroleum Refining
+
+4.    
+Berkshire Hathaway BRK-A, 0.75 %
+Omaha, NE
+Insurance: Property and Casualty (Stock)
+
+5.    
+Apple AAPL, -0.23 %
+Cupertino, CA
+Computers, Office Equipment
+
+6.    
+General Motors GM, -0.86 %
+Detroit, MI
+Motor Vehicles and Parts
+
+7.    
+Phillips 66 PSX, 0.82 %
+Houston, TX
+Petroleum Refining
+
+8.    
+General Electric GE, -0.21 %
+Fairfield, CT
+Diversified Financials
+
+9.    
+Ford Motor F, -1.31 %
+Dearborn, MI
+Motor Vehicles and Parts
+
+10.    
+CVS Health CVS, 0.72 %
+Woonsocket, RI
+Food and Drug Stores
+
+11.    
+McKesson MCK, -1.08 %
+San Francisco, CA
+Wholesalers: Health Care
+
+12.    
+AT&T T, -1.14 %
+Dallas, TX
+Telecommunications
+
+13.    
+Valero Energy VLO, 2.68 %
+San Antonio, TX
+Petroleum Refining
+
+14.    
+UnitedHealth Group UNH, 0.21 %
+Minnetonka, MN
+Health Care: Insurance and Managed Care
+
+15.    
+Verizon VZ, -0.16 %
+New York, NY
+Telecommunications
+
+16.    
+AmerisourceBergen ABC, 0.17 %
+Chesterbrook, PA
+Wholesalers: Health Care
+
+17.    
+Fannie Mae FNMA, 0.00 %
+Washington, DC
+Diversified Financials
+
+18.    
+Costco COST, 0.03 %
+Issaquah, WA
+Specialty Retailers: Other
+
+19.    
+HP HPQ, -1.90 %
+Palo Alto, CA
+Computers, Office Equipment
+
+20.    
+Kroger KR, -0.63 %
+Cincinnati, OH
+Food and Drug Stores
+
+21.    
+JP Morgan Chase JPM, 0.02 %
+New York, NY
+Commercial Banks
+
+22.    
+Express Scripts Holding ESRX, -0.41 %
+St. Louis, MO
+Health Care: Pharmacy and Other Services
+
+23.    
+Bank of America Corp. BAC, -0.90 %
+Charlotte, NC
+Commercial Banks
+
+24.    
+IBM IBM, 0.48 %
+Armonk, NY
+Information Technology Services
+
+25.    
+Marathon Petroleum MPC, 0.70 %
+Findlay, OH
+Petroleum Refining
+
+26.    
+Cardinal Health CAH, -0.21 %
+Dublin, OH
+Wholesalers: Health Care
+
+27.    
+Boeing BA, -2.05 %
+Chicago, IL
+Aerospace and Defense
+
+28.    
+Citigroup C, 0.18 %
+New York, NY
+Commercial Banks
+
+29.    
+Amazon.com AMZN, 1.89 %
+Seattle, WA
+Internet Services and Retailing
+
+30.    
+Wells Fargo WFC, 0.75 %
+San Francisco, CA
+Commercial Banks
+
+31.    
+Microsoft MSFT, -0.71 %
+Redmond, WA
+Computer Software
+
+32.    
+Procter & Gamble PG, -0.23 %
+Cincinnati, OH
+Household and Personal Products
+
+33.    
+Home Depot HD, 1.43 %
+Atlanta, GA
+Specialty Retailers: Other
+
+34.    
+Archer Daniels Midland ADM, -3.69 %
+Chicago, IL
+Food Production
+
+35.    
+Walgreens WBA, 1.33 %
+Deerfield, IL
+Food and Drug Stores
+
+36.    
+Target TGT, -0.29 %
+Minneapolis, MN
+General Merchandisers
+
+37.    
+Johnson & Johnson JNJ, -0.08 %
+New Brunswick, NJ
+Pharmaceuticals
+
+38.    
+Anthem ANTM, -0.62 %
+Indianapolis, IN
+Health Care: Insurance and Managed Care
+
+39.    
+MetLife MET, -0.23 %
+New York, NY
+Insurance: Life, Health (stock)
+
+40.    
+Alphabet GOOGL, 0.64 %
+Mountain View, CA
+Internet Services and Retailing
+
+41.    
+State Farm Insurance Cos. 
+Bloomington, IL
+Insurance: Property and Casualty (Mutual)
+
+42.    
+Freddie Mac FMCC, 0.00 %
+McLean, VA
+Diversified Financials
+43.    
+Comcast CMCSA, 0.77 %
+Philadelphia, PA
+Telecommunications
+44.    
+PepsiCo PEP, -0.04 %
+Purchase, NY
+Food Consumer Products
+45.    
+United Technologies UTX, -0.15 %
+Hartford, CT
+Aerospace and Defense
+46.    
+AIG AIG, -0.75 %
+New York, NY
+Insurance: Property and Casualty (Stock)
+47.    
+UPS UPS, -0.09 %
+Atlanta, GA
+Mail, Package, and Freight Delivery
+48.    
+Dow Chemical DOW, -1.03 %
+Midland, MI
+Chemicals
+49.    
+Aetna AET, -0.89 %
+Hartford, CT
+Health Care: Insurance and Managed Care
+50.    
+Lowe's LOW, 1.18 %
+Mooresville, NC
+Specialty Retailers: Other
+51.    
+ConocoPhillips COP, -2.46 %
+Houston, TX
+Mining, Crude-Oil Production
+52.    
+Intel INTC, -2.41 %
+Santa Clara, CA
+Semiconductors and Other Electronic Components
+53.    
+Energy Transfer Equity ETE, -0.73 %
+Dallas, TX
+Pipelines
+54.    
+Caterpillar CAT, -1.06 %
+Peoria, IL
+Construction and Farm Machinery
+55.    
+Prudential Financial PRU, -1.18 %
+Newark, NJ
+Insurance: Life, Health (stock)
+56.    
+Pfizer PFE, -0.20 %
+New York, NY
+Pharmaceuticals
+57.    
+Walt Disney DIS, -0.17 %
+Burbank, CA
+Entertainment
+58.    
+Humana HUM, -1.44 %
+Louisville, KY
+Health Care: Insurance and Managed Care
+59.    
+Enterprise Products Partners EPD, -2.87 %
+Houston, TX
+Pipelines
+60.    
+Cisco Systems CSCO, 0.57 %
+San Jose, CA
+Network and Other Communications Equipment
+61.    
+Sysco SYY, 1.06 %
+Houston, TX
+Wholesalers: Food and Grocery
+62.    
+Ingram Micro IM, -0.08 %
+Santa Ana, CA
+Wholesalers: Electronics and Office Equipment
+63.    
+Coca-Cola KO, 0.37 %
+Atlanta, GA
+Beverages
+64.    
+Lockheed Martin LMT, -0.27 %
+Bethesda, MD
+Aerospace and Defense
+65.    
+FedEx FDX, -1.20 %
+Memphis, TN
+Mail, Package, and Freight Delivery
+66.    
+Johnson Controls JCI, -2.30 %
+Milwaukee, WI
+Motor Vehicles and Parts
+67.    
+Plains GP Holdings PAGP, -3.26 %
+Houston, TX
+Pipelines
+68.    
+World Fuel Services INT, -0.02 %
+Miami, FL
+Wholesalers: Diversified
+69.    
+CHS CHSCP, 0.42 %
+Inver Grove Heights, MN
+Food Production
+70.    
+American Airlines Group AAL, 0.56 %
+Fort Worth, TX
+Airlines
+71.    
+Merck MRK, -0.40 %
+Kenilworth, NJ
+Pharmaceuticals
+72.    
+Best Buy BBY, -2.60 %
+Richfield, MN
+Specialty Retailers: Other
+73.    
+Delta Air Lines DAL, 0.56 %
+Atlanta, GA
+Airlines
+74.    
+Honeywell International HON, 0.75 %
+Morris Township, NJ
+Electronics, Electrical Equip.
+75.    
+HCA Holdings HCA, 0.15 %
+Nashville, TN
+Health Care: Medical Facilities
+76.    
+Goldman Sachs Group GS, -0.56 %
+New York, NY
+Commercial Banks
+77.    
+Tesoro TSO, 5.13 %
+San Antonio, TX
+Petroleum Refining
+78.    
+Liberty Mutual Insurance Group 
+Boston, MA
+Insurance: Property and Casualty (Stock)
+79.    
+United Continental Holdings UAL, 3.62 %
+Chicago, IL
+Airlines
+80.    
+New York Life Insurance 
+New York, NY
+Insurance: Life, Health (Mutual)
+81.    
+Oracle ORCL, 0.41 %
+Redwood City, CA
+Computer Software
+82.    
+Morgan Stanley MS, 0.17 %
+New York, NY
+Commercial Banks
+83.    
+Tyson Foods TSN, 0.02 %
+Springdale, AR
+Food Production
+84.    
+Safeway SWY
+Pleasanton, CA
+Food and Drug Stores
+85.    
+Nationwide 
+Columbus, OH
+Insurance: Property and Casualty (Mutual)
+86.    
+Deere DE, -4.15 %
+Moline, IL
+Construction and Farm Machinery
+87.    
+DuPont DD, 0.00 %
+Wilmington, DE
+Chemicals
+88.    
+American Express AXP, 1.03 %
+New York, NY
+Commercial Banks
+89.    
+Allstate ALL, -0.47 %
+Northbrook, IL
+Insurance: Property and Casualty (Stock)
+90.    
+Cigna CI, -1.26 %
+Bloomfield, CT
+Health Care: Insurance and Managed Care
+91.    
+Mondelez International MDLZ, -0.38 %
+Deerfield, IL
+Food Consumer Products
+92.    
+TIAA-CREF 
+New York, NY
+Insurance: Life, Health (Mutual)
+93.    
+INTL FCStone INTL, 0.77 %
+New York, NY
+Diversified Financials
+94.    
+Massachusetts Mutual Life Insurance 
+Springfield, MA
+Insurance: Life, Health (Mutual)
+95.    
+DirecTV 
+El Segundo, CA
+Telecommunications
+96.    
+Halliburton HAL, -0.29 %
+Houston, TX
+Oil and Gas Equipment, Services
+97.    
+Twenty-First Century Fox FOXA, 0.87 %
+New York, NY
+Entertainment
+98.    
+3M MMM, -0.21 %
+St. Paul, MN
+zMiscellaneous
+99.    
+Sears Holdings SHLD, -3.07 %
+Hoffman Estates, IL
+General Merchandisers
+100.    
+General Dynamics GD, 0.16 %
+Falls Church, VA
+Aerospace and Defense
+101.    
+Publix Super Markets 
+Lakeland, FL
+Food and Drug Stores
+102.    
+Philip Morris International PM, 0.32 %
+New York, NY
+Tobacco
+103.    
+TJX TJX, -0.03 %
+Framingham, MA
+Specialty Retailers: Apparel
+104.    
+Time Warner TWX, 0.08 %
+New York, NY
+Entertainment
+105.    
+Macy's M, -2.19 %
+Cincinnati, OH
+General Merchandisers
+106.    
+Nike NKE, 1.21 %
+Beaverton, OR
+Apparel
+107.    
+Tech Data TECD, 2.34 %
+Clearwater, FL
+Wholesalers: Electronics and Office Equipment
+108.    
+Avnet AVT, -0.19 %
+Phoenix, AZ
+Wholesalers: Electronics and Office Equipment
+109.    
+Northwestern Mutual 
+Milwaukee, WI
+Insurance: Life, Health (Mutual)
+110.    
+McDonald's MCD, -0.55 %
+Oak Brook, IL
+Food Services
+111.    
+Exelon EXC, -0.67 %
+Chicago, IL
+Utilities: Gas and Electric
+112.    
+Travelers Cos. TRV, -0.70 %
+New York, NY
+Insurance: Property and Casualty (Stock)
+113.    
+Qualcomm QCOM, 0.69 %
+San Diego, CA
+Network and Other Communications Equipment
+114.    
+International Paper IP, -3.71 %
+Memphis, TN
+Packaging, Containers
+115.    
+Occidental Petroleum OXY, -0.04 %
+Houston, TX
+Mining, Crude-Oil Production
+116.    
+Duke Energy DUK, -2.18 %
+Charlotte, NC
+Utilities: Gas and Electric
+117.    
+Rite Aid RAD, 0.51 %
+Camp Hill, PA
+Food and Drug Stores
+118.    
+Gilead Sciences GILD, -1.74 %
+Foster City, CA
+Pharmaceuticals
+119.    
+Baker Hughes BHI, 0.36 %
+Houston, TX
+Oil and Gas Equipment, Services
+120.    
+Emerson Electric EMR, -0.58 %
+St. Louis, MO
+Electronics, Electrical Equip.
+121.    
+EMC EMC, -0.36 %
+Hopkinton, MA
+Computer Peripherals
+122.    
+USAA 
+San Antonio, TX
+Insurance: Property and Casualty (Stock)
+123.    
+Union Pacific UNP, 1.58 %
+Omaha, NE
+Railroads
+124.    
+Northrop Grumman NOC, -1.04 %
+Falls Church, VA
+Aerospace and Defense
+125.    
+Alcoa AA, -3.08 %
+New York, NY
+Metals
+126.    
+Capital One Financial COF, -0.30 %
+McLean, VA
+Commercial Banks
+127.    
+National Oilwell Varco NOV, -0.17 %
+Houston, TX
+Oil and Gas Equipment, Services
+128.    
+US Foods 
+Rosemont, IL
+Wholesalers: Food and Grocery
+129.    
+Raytheon RTN, 1.64 %
+Waltham, MA
+Aerospace and Defense
+130.    
+Time Warner Cable TWC, 0.58 %
+New York, NY
+Telecommunications
+131.    
+Arrow Electronics ARW, -0.40 %
+Centennial, CO
+Wholesalers: Electronics and Office Equipment
+132.    
+Aflac AFL, 0.27 %
+Columbus, GA
+Insurance: Life, Health (stock)
+133.    
+Staples SPLS, -0.52 %
+Framingham, MA
+Specialty Retailers: Other
+134.    
+Abbott Laboratories ABT, 0.57 %
+Abbott Park, IL
+Medical Products and Equipment
+135.    
+Community Health Systems CYH, -2.60 %
+Franklin, TN
+Health Care: Medical Facilities
+136.    
+Fluor FLR, -2.32 %
+Irving, TX
+Engineering, Construction
+137.    
+Freeport-McMoRan FCX, -2.66 %
+Phoenix, AZ
+Mining, Crude-Oil Production
+138.    
+U.S. Bancorp USB, -0.08 %
+Minneapolis, MN
+Commercial Banks
+139.    
+Nucor NUE, -1.60 %
+Charlotte, NC
+Metals
+140.    
+Kimberly-Clark KMB, 0.52 %
+Irving, TX
+Household and Personal Products
+141.    
+Hess HES, 0.57 %
+New York, NY
+Petroleum Refining
+142.    
+Chesapeake Energy CHK, 1.01 %
+Oklahoma City, OK
+Mining, Crude-Oil Production
+143.    
+Xerox XRX, 0.21 %
+Norwalk, CT
+Information Technology Services
+144.    
+ManpowerGroup MAN, -0.32 %
+Milwaukee, WI
+Temporary Help
+145.    
+Amgen AMGN, 0.55 %
+Thousand Oaks, CA
+Pharmaceuticals
+146.    
+AbbVie ABBV, -0.48 %
+North Chicago, IL
+Pharmaceuticals
+147.    
+Danaher DHR, -0.02 %
+Washington, DC
+Scientific,Photographic and Control Equipment
+148.    
+Whirlpool WHR, 1.73 %
+Benton Harbor, MI
+Electronics, Electrical Equip.
+149.    
+PBF Energy PBF, 3.04 %
+Parsippany, NJ
+Petroleum Refining
+150.    
+HollyFrontier HFC, 2.43 %
+Dallas, TX
+Petroleum Refining
+
+151.    
+Eli Lilly LLY, -1.17 %
+Indianapolis, IN
+Pharmaceuticals
+152.    
+Devon Energy DVN, -5.33 %
+Oklahoma City, OK
+Mining, Crude-Oil Production
+153.    
+Progressive PGR, -0.13 %
+Mayfield Village, OH
+Insurance: Property and Casualty (Stock)
+
+154.    
+Cummins CMI, -0.63 %
+Columbus, IN
+Construction and Farm Machinery
+155.    
+Icahn Enterprises IEP, -11.12 %
+New York, NY
+Petroleum Refining
+156.    
+AutoNation AN, -4.02 %
+Fort Lauderdale, FL
+Automotive Retailing, Services
+157.    
+Kohl's KSS, -0.98 %
+Menomonee Falls, WI
+General Merchandisers
+158.    
+Paccar PCAR, -0.74 %
+Bellevue, WA
+Motor Vehicles and Parts
+159.    
+Dollar General DG, -0.83 %
+Goodlettsville, TN
+General Merchandisers
+160.    
+Hartford Financial Services Group HIG, 0.02 %
+Hartford, CT
+Insurance: Property and Casualty (Stock)
+161.    
+Southwest Airlines LUV, 0.79 %
+Dallas, TX
+Airlines
+162.    
+Anadarko Petroleum APC, -4.54 %
+The Woodlands, TX
+Mining, Crude-Oil Production
+163.    
+Southern SO, -0.61 %
+Atlanta, GA
+Utilities: Gas and Electric
+164.    
+Supervalu SVU, -0.43 %
+Eden Prairie, MN
+Food and Drug Stores
+165.    
+Kraft Foods Group 
+Northfield, IL
+Food Consumer Products
+166.    
+Goodyear Tire & Rubber GT, -2.05 %
+Akron, OH
+Motor Vehicles and Parts
+167.    
+EOG Resources EOG, 0.36 %
+Houston, TX
+Mining, Crude-Oil Production
+168.    
+CenturyLink CTL, -1.95 %
+Monroe, LA
+Telecommunications
+169.    
+Altria Group MO, -0.10 %
+Richmond, VA
+Tobacco
+170.    
+Tenet Healthcare THC, -4.87 %
+Dallas, TX
+Health Care: Medical Facilities
+171.    
+General Mills GIS, 0.20 %
+Minneapolis, MN
+Food Consumer Products
+172.    
+eBay EBAY, 1.19 %
+San Jose, CA
+Internet Services and Retailing
+173.    
+ConAgra Foods CAG, 0.19 %
+Omaha, NE
+Food Consumer Products
+174.    
+Lear LEA, -1.50 %
+Southfield, MI
+Motor Vehicles and Parts
+175.    
+TRW Automotive Holdings 
+Livonia, MI
+Motor Vehicles and Parts
+176.    
+United States Steel X, -2.64 %
+Pittsburgh, PA
+Metals
+177.    
+Penske Automotive Group PAG, -1.93 %
+Bloomfield Hills, MI
+Automotive Retailing, Services
+178.    
+AES AES, -2.99 %
+Arlington, VA
+Utilities: Gas and Electric
+179.    
+Colgate-Palmolive CL, 0.36 %
+New York, NY
+Household and Personal Products
+180.    
+Global Partners GLP, -3.74 %
+Waltham, MA
+Wholesalers: Diversified
+181.    
+Thermo Fisher Scientific TMO, 0.36 %
+Waltham, MA
+Scientific,Photographic and Control Equipment
+182.    
+PG&E Corp. PCG, -0.20 %
+San Francisco, CA
+Utilities: Gas and Electric
+183.    
+NextEra Energy NEE, 0.37 %
+Juno Beach, FL
+Utilities: Gas and Electric
+184.    
+American Electric Power AEP, -0.86 %
+Columbus, OH
+Utilities: Gas and Electric
+185.    
+Baxter International BAX, -1.10 %
+Deerfield, IL
+Medical Products and Equipment
+186.    
+Centene CNC, -0.88 %
+St. Louis, MO
+Health Care: Insurance and Managed Care
+187.    
+Starbucks SBUX, 1.21 %
+Seattle, WA
+Food Services
+188.    
+Gap GPS, 0.23 %
+San Francisco, CA
+Specialty Retailers: Apparel
+189.    
+Bank of New York Mellon Corp. BK, 1.13 %
+New York, NY
+Commercial Banks
+190.    
+Micron Technology MU, -2.96 %
+Boise, ID
+Semiconductors and Other Electronic Components
+191.    
+Jabil Circuit JBL, 0.88 %
+St. Petersburg, FL
+Semiconductors and Other Electronic Components
+192.    
+PNC Financial Services Group PNC, 0.29 %
+Pittsburgh, PA
+Commercial Banks
+193.    
+Kinder Morgan KMI, -2.91 %
+Houston, TX
+Pipelines
+194.    
+Office Depot ODP, -1.90 %
+Boca Raton, FL
+Specialty Retailers: Other
+195.    
+Bristol-Myers Squibb BMY, 0.76 %
+New York, NY
+Pharmaceuticals
+196.    
+NRG Energy NRG, -4.03 %
+Princeton, NJ
+Energy
+197.    
+Monsanto MON, -1.56 %
+St. Louis, MO
+Chemicals
+198.    
+PPG Industries PPG, 0.99 %
+Pittsburgh, PA
+Chemicals
+199.    
+Genuine Parts GPC, 1.41 %
+Atlanta, GA
+Wholesalers: Diversified
+200.    
+Omnicom Group OMC, 0.67 %
+New York, NY
+Advertising, marketing
+201.    
+Illinois Tool Works ITW, 0.30 %
+Glenview, IL
+Industrial Machinery
+202.    
+Murphy USA MUSA, -1.03 %
+El Dorado, AR
+Specialty Retailers: Other
+203.    
+Land O'Lakes 
+Arden Hills, MN
+Food Consumer Products
+204.    
+Western Refining WNR, 1.93 %
+El Paso, TX
+Petroleum Refining
+205.    
+Western Digital WDC, -0.65 %
+Irvine, CA
+Computer Peripherals
+206.    
+FirstEnergy FE, -2.83 %
+Akron, OH
+Utilities: Gas and Electric
+207.    
+Aramark ARMK, -0.82 %
+Philadelphia, PA
+Diversified Outsourcing Services
+208.    
+DISH Network DISH, 2.41 %
+Englewood, CO
+Telecommunications
+209.    
+Las Vegas Sands LVS, -0.35 %
+Las Vegas, NV
+Hotels, Casinos, Resorts
+210.    
+Kellogg K, -0.36 %
+Battle Creek, MI
+Food Consumer Products
+211.    
+Loews L, -0.83 %
+New York, NY
+Insurance: Property and Casualty (Stock)
+212.    
+CBS CBS, -1.53 %
+New York, NY
+Entertainment
+213.    
+Ecolab ECL, -0.91 %
+St. Paul, MN
+Chemicals
+214.    
+Whole Foods Market WFM, 0.00 %
+Austin, TX
+Food and Drug Stores
+215.    
+Chubb CB, -0.59 %
+Warren, NJ
+Insurance: Property and Casualty (Stock)
+216.    
+Health Net HNT, -0.63 %
+Woodland Hills, CA
+Health Care: Insurance and Managed Care
+217.    
+Waste Management WM, 0.34 %
+Houston, TX
+Waste Management
+218.    
+Apache APA, -3.79 %
+Houston, TX
+Mining, Crude-Oil Production
+219.    
+Textron TXT, -1.39 %
+Providence, RI
+Aerospace and Defense
+220.    
+Synnex SNX, 1.13 %
+Fremont, CA
+Wholesalers: Electronics and Office Equipment
+221.    
+Marriott International MAR, 1.19 %
+Bethesda, MD
+Hotels, Casinos, Resorts
+222.    
+Viacom VIAB, -1.20 %
+New York, NY
+Entertainment
+223.    
+Lincoln National LNC, 0.11 %
+Radnor, PA
+Insurance: Life, Health (stock)
+224.    
+Nordstrom JWN, -6.73 %
+Seattle, WA
+General Merchandisers
+225.    
+C.H. Robinson Worldwide CHRW, -0.68 %
+Eden Prairie, MN
+Transportation and Logistics
+226.    
+Edison International EIX, -1.27 %
+Rosemead, CA
+Utilities: Gas and Electric
+227.    
+Marathon Oil MRO, -3.61 %
+Houston, TX
+Mining, Crude-Oil Production
+228.    
+Yum Brands YUM, -0.72 %
+Louisville, KY
+Food Services
+229.    
+Computer Sciences CSC, -0.29 %
+Falls Church, VA
+Information Technology Services
+230.    
+Parker-Hannifin PH, -0.86 %
+Cleveland, OH
+Industrial Machinery
+231.    
+DaVita HealthCare Partners DVA, -1.09 %
+Denver, CO
+Health Care: Medical Facilities
+232.    
+CarMax KMX, -2.74 %
+Richmond, VA
+Automotive Retailing, Services
+233.    
+Texas Instruments TXN, -0.55 %
+Dallas, TX
+Semiconductors and Other Electronic Components
+234.    
+WellCare Health Plans WCG, -1.34 %
+Tampa, FL
+Health Care: Insurance and Managed Care
+235.    
+Marsh & McLennan MMC, -0.33 %
+New York, NY
+Diversified Financials
+236.    
+Consolidated Edison ED, -0.62 %
+New York, NY
+Utilities: Gas and Electric
+237.    
+Oneok OKE, -2.50 %
+Tulsa, OK
+Pipelines
+238.    
+Visa V, 0.41 %
+Foster City, CA
+Financial Data Services
+239.    
+Jacobs Engineering Group JEC, -0.03 %
+Pasadena, CA
+Engineering, Construction
+240.    
+CSX CSX, -1.21 %
+Jacksonville, FL
+Railroads
+241.    
+Entergy ETR, -0.63 %
+New Orleans, LA
+Utilities: Gas and Electric
+242.    
+Facebook FB, 1.06 %
+Menlo Park, CA
+Internet Services and Retailing
+243.    
+Dominion Resources D, -0.42 %
+Richmond, VA
+Utilities: Gas and Electric
+244.    
+Leucadia National LUK, -1.47 %
+New York, NY
+Food Production
+245.    
+Toys "R" Us 
+Wayne, NJ
+Specialty Retailers: Other
+246.    
+DTE Energy DTE, -0.49 %
+Detroit, MI
+Utilities: Gas and Electric
+247.    
+Ameriprise Financial AMP, -1.89 %
+Minneapolis, MN
+Diversified Financials
+248.    
+VF VFC, -4.41 %
+Greensboro, NC
+Apparel
+249.    
+Praxair PX, -1.14 %
+Danbury, CT
+Chemicals
+250.    
+J.C. Penney JCP, -4.06 %
+Plano, TX
+General Merchandisers
+251.    
+Automatic Data Processing ADP, 0.75 %
+Roseland, NJ
+Diversified Outsourcing Services
+252.    
+L-3 Communications LLL, 0.11 %
+New York, NY
+Aerospace and Defense
+253.    
+CDW CDW, 1.81 %
+Vernon Hills, IL
+Information Technology Services
+254.    
+Guardian Life Ins. Co. of America 
+New York, NY
+Insurance: Life, Health (Mutual)
+255.    
+Xcel Energy XEL, -0.78 %
+Minneapolis, MN
+Utilities: Gas and Electric
+256.    
+Norfolk Southern NSC, 0.23 %
+Norfolk, VA
+Railroads
+257.    
+PPL PPL, -0.71 %
+Allentown, PA
+Utilities: Gas and Electric
+258.    
+R.R. Donnelley & Sons RRD, -2.63 %
+Chicago, IL
+Publishing, Printing
+259.    
+Huntsman HUN, -3.73 %
+Salt Lake City, UT
+Chemicals
+260.    
+Bed Bath & Beyond BBBY, -1.13 %
+Union, NJ
+Specialty Retailers: Other
+261.    
+Stanley Black & Decker SWK, -0.66 %
+New Britain, CT
+Home Equipment, Furnishings
+262.    
+L Brands LB, 0.29 %
+Columbus, OH
+Specialty Retailers: Apparel
+263.    
+Liberty Interactive QVCA, -0.97 %
+Englewood, CO
+Internet Services and Retailing
+264.    
+Farmers Insurance Exchange 
+Woodland Hills, CA
+Insurance: Property and Casualty (Mutual)
+265.    
+First Data FDC, 4.04 %
+Atlanta, GA
+Financial Data Services
+266.    
+Sherwin-Williams SHW, 0.29 %
+Cleveland, OH
+Chemicals
+267.    
+BlackRock BLK, -0.53 %
+New York, NY
+Securities
+268.    
+Voya Financial VOYA, 0.59 %
+New York, NY
+Insurance: Life, Health (stock)
+269.    
+Ross Stores ROST, -0.24 %
+Dublin, CA
+Specialty Retailers: Apparel
+270.    
+Sempra Energy SRE, 0.38 %
+San Diego, CA
+Utilities: Gas and Electric
+271.    
+Estee Lauder EL, 0.42 %
+New York, NY
+Household and Personal Products
+272.    
+H.J. Heinz 
+Pittsburgh, PA
+Food Consumer Products
+273.    
+Reinsurance Group of America RGA, 0.70 %
+Chesterfield, MO
+Insurance: Life, Health (stock)
+274.    
+Public Service Enterprise Group PEG, 0.30 %
+Newark, NJ
+Utilities: Gas and Electric
+275.    
+Cameron International CAM, 0.33 %
+Houston, TX
+Oil and Gas Equipment, Services
+276.    
+Navistar International NAV, -5.79 %
+Lisle, IL
+Motor Vehicles and Parts
+277.    
+CST Brands CST, -3.67 %
+San Antonio, TX
+Specialty Retailers: Other
+278.    
+State Street Corp. STT, 1.10 %
+Boston, MA
+Commercial Banks
+279.    
+Unum Group UNM, 0.51 %
+Chattanooga, TN
+Insurance: Life, Health (stock)
+280.    
+Hilton Worldwide Holdings HLT, 1.38 %
+McLean, VA
+Hotels, Casinos, Resorts
+281.    
+Family Dollar Stores 
+Matthews, NC
+General Merchandisers
+282.    
+Principal Financial PFG, -1.00 %
+Des Moines, IA
+Insurance: Life, Health (stock)
+283.    
+Reliance Steel & Aluminum RS, -0.73 %
+Los Angeles, CA
+Metals
+284.    
+Air Products & Chemicals APD, 0.27 %
+Allentown, PA
+Chemicals
+285.    
+Assurant AIZ, 2.78 %
+New York, NY
+Insurance: Property and Casualty (Stock)
+286.    
+Peter Kiewit Sons' 
+Omaha, NE
+Engineering, Construction
+287.    
+Henry Schein HSIC, 1.68 %
+Melville, NY
+Wholesalers: Health Care
+288.    
+Cognizant Technology Solutions CTSH, -0.20 %
+Teaneck, NJ
+Information Technology Services
+289.    
+MGM Resorts International MGM, -1.85 %
+Las Vegas, NV
+Hotels, Casinos, Resorts
+290.    
+W.W. Grainger GWW, 0.66 %
+Lake Forest, IL
+Wholesalers: Diversified
+291.    
+Group 1 Automotive GPI, -0.42 %
+Houston, TX
+Automotive Retailing, Services
+292.    
+BB&T Corp. BBT, 0.37 %
+Winston-Salem, NC
+Commercial Banks
+293.    
+WestRock WRK, -3.57 %
+Norcross, GA
+Packaging, Containers
+294.    
+Advance Auto Parts AAP, 0.22 %
+Roanoke, VA
+Specialty Retailers: Other
+295.    
+Ally Financial ALLY, -1.52 %
+Detroit, MI
+Commercial Banks
+296.    
+AGCO AGCO, -2.85 %
+Duluth, GA
+Construction and Farm Machinery
+297.    
+Corning GLW, -0.96 %
+Corning, NY
+Network and Other Communications Equipment
+298.    
+Biogen BIIB, 0.91 %
+Cambridge, MA
+Pharmaceuticals
+299.    
+NGL Energy Partners NGL, -3.06 %
+Tulsa, OK
+Wholesalers: Diversified
+300.    
+Stryker SYK, 0.80 %
+Kalamazoo, MI
+Medical Products and Equipment
+301.    
+Molina Healthcare MOH, -1.36 %
+Long Beach, CA
+Health Care: Insurance and Managed Care
+302.    
+Precision Castparts PCP
+Portland, OR
+Aerospace and Defense
+303.    
+Discover Financial Services DFS, -0.52 %
+Riverwoods, IL
+Commercial Banks
+304.    
+Genworth Financial GNW, -5.39 %
+Richmond, VA
+Insurance: Life, Health (stock)
+305.    
+Eastman Chemical EMN, -1.67 %
+Kingsport, TN
+Chemicals
+306.    
+Dean Foods DF, -1.25 %
+Dallas, TX
+Food Consumer Products
+307.    
+AutoZone AZO, 1.52 %
+Memphis, TN
+Specialty Retailers: Other
+308.    
+MasterCard MA, 0.87 %
+Purchase, NY
+Financial Data Services
+309.    
+Owens & Minor OMI, -0.46 %
+Mechanicsville, VA
+Wholesalers: Health Care
+310.    
+Hormel Foods HRL, -0.33 %
+Austin, MN
+Food Consumer Products
+311.    
+GameStop GME, -3.59 %
+Grapevine, TX
+Specialty Retailers: Other
+312.    
+Autoliv ALV, -0.86 %
+Auburn Hills, MI
+Motor Vehicles and Parts
+313.    
+CenterPoint Energy CNP, -0.65 %
+Houston, TX
+Utilities: Gas and Electric
+314.    
+Fidelity National Financial FNF, -0.93 %
+Jacksonville, FL
+Insurance: Property and Casualty (Stock)
+315.    
+Sonic Automotive SAH, -2.16 %
+Charlotte, NC
+Automotive Retailing, Services
+316.    
+HD Supply Holdings HDS, 0.60 %
+Atlanta, GA
+Wholesalers: Diversified
+317.    
+Charter Communications CHTR, 0.87 %
+Stamford, CT
+Telecommunications
+318.    
+Crown Holdings CCK, 0.69 %
+Philadelphia, PA
+Packaging, Containers
+319.    
+Applied Materials AMAT, 7.05 %
+Santa Clara, CA
+Semiconductors and Other Electronic Components
+320.    
+Mosaic MOS, -5.13 %
+Plymouth, MN
+Chemicals
+321.    
+CBRE Group CBG, -0.75 %
+Los Angeles, CA
+Real estate
+322.    
+Avon Products AVP, -8.81 %
+New York, NY
+Household and Personal Products
+323.    
+Republic Services RSG, 0.13 %
+Phoenix, AZ
+Waste Management
+324.    
+Universal Health Services UHS, -0.31 %
+King of Prussia, PA
+Health Care: Medical Facilities
+325.    
+Darden Restaurants DRI, -0.54 %
+Orlando, FL
+Food Services
+326.    
+Steel Dynamics STLD, -0.17 %
+Fort Wayne, IN
+Metals
+327.    
+SunTrust Banks STI, 0.77 %
+Atlanta, GA
+Commercial Banks
+328.    
+Caesars Entertainment CZR, -0.82 %
+Las Vegas, NV
+Hotels, Casinos, Resorts
+329.    
+Targa Resources TRGP, -7.16 %
+Houston, TX
+Pipelines
+330.    
+Dollar Tree DLTR, 0.19 %
+Chesapeake, VA
+Specialty Retailers: Other
+331.    
+News Corp. NWSA, 0.65 %
+New York, NY
+Publishing, Printing
+332.    
+Ball BLL, -0.71 %
+Broomfield, CO
+Packaging, Containers
+333.    
+Thrivent Financial for Lutherans 
+Minneapolis, MN
+Insurance: Life, Health (Mutual)
+334.    
+Masco MAS, 2.18 %
+Taylor, MI
+Home Equipment, Furnishings
+335.    
+Franklin Resources BEN, -1.67 %
+San Mateo, CA
+Securities
+336.    
+Avis Budget Group CAR, -0.68 %
+Parsippany, NJ
+Automotive Retailing, Services
+337.    
+Reynolds American RAI, 0.00 %
+Winston-Salem, NC
+Tobacco
+338.    
+Becton Dickinson BDX, 1.20 %
+Franklin Lakes, NJ
+Medical Products and Equipment
+339.    
+Priceline Group PCLN, 2.60 %
+Norwalk, CT
+Internet Services and Retailing
+340.    
+Broadcom BRCM
+Irvine, CA
+Semiconductors and Other Electronic Components
+341.    
+Tenneco TEN, -1.22 %
+Lake Forest, IL
+Motor Vehicles and Parts
+342.    
+Campbell Soup CPB, -0.03 %
+Camden, NJ
+Food Consumer Products
+343.    
+AECOM ACM, -0.19 %
+Los Angeles, CA
+Engineering, Construction
+344.    
+Visteon VC, -1.43 %
+Van Buren Township, MI
+Motor Vehicles and Parts
+345.    
+Delek US Holdings DK, 1.70 %
+Brentwood, TN
+Petroleum Refining
+346.    
+Dover DOV, -1.67 %
+Downers Grove, IL
+Industrial Machinery
+347.    
+BorgWarner BWA, -1.04 %
+Auburn Hills, MI
+Motor Vehicles and Parts
+348.    
+Jarden JAH, 0.33 %
+Boca Raton, FL
+Home Equipment, Furnishings
+349.    
+UGI UGI, -1.23 %
+King of Prussia, PA
+Energy
+350.    
+Murphy Oil MUR, -7.29 %
+El Dorado, AR
+Mining, Crude-Oil Production
+351.    
+PVH PVH, -1.82 %
+New York, NY
+Apparel
+352.    
+Core-Mark Holding CORE, 0.99 %
+South San Francisco, CA
+Wholesalers: Food and Grocery
+353.    
+Calpine CPN, -6.00 %
+Houston, TX
+Energy
+354.    
+D.R. Horton DHI, 1.75 %
+Fort Worth, TX
+Homebuilders
+355.    
+Weyerhaeuser WY, -4.07 %
+Federal Way, WA
+Forest and Paper Products
+356.    
+KKR KKR, 0.08 %
+New York, NY
+Securities
+357.    
+FMC Technologies FTI, 1.37 %
+Houston, TX
+Oil and Gas Equipment, Services
+358.    
+American Family Insurance Group
+Madison, WI
+Insurance: Property and Casualty (Stock)
+359.    
+SpartanNash SPTN, 0.47 %
+Grand Rapids, MI
+Wholesalers: Food and Grocery
+360.    
+WESCO International WCC, -1.20 %
+Pittsburgh, PA
+Wholesalers: Diversified
+361.    
+Quanta Services PWR, 0.59 %
+Houston, TX
+Engineering, Construction
+362.    
+Mohawk Industries MHK, 1.60 %
+Calhoun, GA
+zMiscellaneous
+363.    
+Motorola Solutions MSI, 1.88 %
+Schaumburg, IL
+Network and Other Communications Equipment
+364.    
+Lennar LEN, -0.07 %
+Miami, FL
+Homebuilders
+365.    
+TravelCenters of America TA, -2.15 %
+Westlake, OH
+Specialty Retailers: Other
+366.    
+Sealed Air SEE, 0.37 %
+Charlotte, NC
+Packaging, Containers
+367.    
+Eversource Energy ES, 0.39 %
+Springfield, MA
+Utilities: Gas and Electric
+368.    
+Coca-Cola Enterprises CCE, 0.68 %
+Atlanta, GA
+Beverages
+369.    
+Celgene CELG, -0.88 %
+Summit, NJ
+Pharmaceuticals
+370.    
+Williams WMB, -2.58 %
+Tulsa, OK
+Energy
+371.    
+Ashland ASH, -0.05 %
+Covington, KY
+Chemicals
+372.    
+Interpublic Group IPG, 1.29 %
+New York, NY
+Advertising, marketing
+373.    
+Blackstone Group BX, -2.27 %
+New York, NY
+Diversified Financials
+374.    
+Ralph Lauren RL, -0.62 %
+New York, NY
+Apparel
+375.    
+Quest Diagnostics DGX, 0.39 %
+Madison, NJ
+Health Care: Pharmacy and Other Services
+376.    
+Hershey HSY, 0.60 %
+Hershey, PA
+Food Consumer Products
+377.    
+Terex TEX, 3.80 %
+Westport, CT
+Construction and Farm Machinery
+378.    
+Boston Scientific BSX, -0.29 %
+Marlborough, MA
+Medical Products and Equipment
+379.    
+Newmont Mining NEM, -0.92 %
+Greenwood Village, CO
+Mining, Crude-Oil Production
+380.    
+Allergan 
+Irvine, CA
+Pharmaceuticals
+381.    
+O'Reilly Automotive ORLY, 1.74 %
+Springfield, MO
+Specialty Retailers: Other
+382.    
+Casey's General Stores CASY, 2.12 %
+Ankeny, IA
+Specialty Retailers: Other
+383.    
+CMS Energy CMS, -0.71 %
+Jackson, MI
+Utilities: Gas and Electric
+384.    
+Foot Locker FL, 0.75 %
+New York, NY
+Specialty Retailers: Apparel
+385.    
+W.R. Berkley WRB, -0.33 %
+Greenwich, CT
+Insurance: Property and Casualty (Stock)
+386.    
+PetSmart 
+Phoenix, AZ
+Specialty Retailers: Other
+387.    
+Pacific Life 
+Newport Beach, CA
+Insurance: Life, Health (stock)
+388.    
+Commercial Metals CMC, -3.41 %
+Irving, TX
+Metals
+389.    
+Agilent Technologies A, 0.67 %
+Santa Clara, CA
+Scientific,Photographic and Control Equipment
+390.    
+Huntington Ingalls Industries HII, -0.01 %
+Newport News, VA
+Aerospace and Defense
+391.    
+Mutual of Omaha Insurance 
+Omaha, NE
+Insurance: Life, Health (stock)
+392.    
+Live Nation Entertainment LYV, 2.35 %
+Beverly Hills, CA
+Entertainment
+393.    
+Dick's Sporting Goods DKS, -2.41 %
+Coraopolis, PA
+Specialty Retailers: Other
+394.    
+Oshkosh OSK, -1.10 %
+Oshkosh, WI
+Motor Vehicles and Parts
+395.    
+Celanese CE, -0.25 %
+Irving, TX
+Chemicals
+396.    
+Spirit AeroSystems Holdings SPR, -2.82 %
+Wichita, KS
+Aerospace and Defense
+397.    
+United Natural Foods UNFI, 3.08 %
+Providence, RI
+Wholesalers: Food and Grocery
+398.    
+Peabody Energy BTU, -11.69 %
+St. Louis, MO
+Mining, Crude-Oil Production
+399.    
+Owens-Illinois OI, -5.38 %
+Perrysburg, OH
+Packaging, Containers
+400.    
+Dillard's DDS, -3.09 %
+Little Rock, AR
+General Merchandisers
+401.    
+Level 3 Communications LVLT, -0.41 %
+Broomfield, CO
+Telecommunications
+402.    
+Pantry 
+Cary, NC
+Specialty Retailers: Other
+403.    
+LKQ LKQ, 1.39 %
+Chicago, IL
+Wholesalers: Diversified
+404.    
+Integrys Energy Group 
+Chicago, IL
+Utilities: Gas and Electric
+405.    
+Symantec SYMC, 0.66 %
+Mountain View, CA
+Computer Software
+406.    
+Buckeye Partners BPL, -2.06 %
+Houston, TX
+Pipelines
+407.    
+Ryder System R, -3.12 %
+Miami, FL
+Trucking, Truck Leasing
+408.    
+SanDisk SNDK, -0.92 %
+Milpitas, CA
+Semiconductors and Other Electronic Components
+409.    
+Rockwell Automation ROK, -0.31 %
+Milwaukee, WI
+Electronics, Electrical Equip.
+410.    
+Dana Holding DAN, -2.94 %
+Maumee, OH
+Motor Vehicles and Parts
+411.    
+Lansing Trade Group 
+Overland Park, KS
+Wholesalers: Diversified
+412.    
+NCR NCR, 0.36 %
+Duluth, GA
+Computers, Office Equipment
+413.    
+Expeditors International of Washington EXPD, -0.09 %
+Seattle, WA
+Transportation and Logistics
+414.    
+Omnicare 
+Cincinnati, OH
+Health Care: Pharmacy and Other Services
+415.    
+AK Steel Holding AKS, -1.95 %
+West Chester, OH
+Metals
+416.    
+Fifth Third Bancorp FITB, 0.83 %
+Cincinnati, OH
+Commercial Banks
+417.    
+Seaboard SEB, -0.30 %
+Shawnee Mission, KS
+Food Production
+418.    
+NiSource NI, 0.00 %
+Merrillville, IN
+Utilities: Gas and Electric
+419.    
+Cablevision Systems CVC, 0.09 %
+Bethpage, NY
+Telecommunications
+420.    
+Anixter International AXE, 0.26 %
+Glenview, IL
+Wholesalers: Diversified
+421.    
+EMCOR Group EME, 1.46 %
+Norwalk, CT
+Engineering, Construction
+422.    
+Fidelity National Information Services FIS, 0.91 %
+Jacksonville, FL
+Financial Data Services
+423.    
+Barnes & Noble BKS, -5.68 %
+New York, NY
+Specialty Retailers: Other
+424.    
+KBR KBR, -0.33 %
+Houston, TX
+Engineering, Construction
+425.    
+Auto-Owners Insurance 
+Lansing, MI
+Insurance: Property and Casualty (Mutual)
+426.    
+Jones Financial 
+Des Peres, MO
+Securities
+427.    
+Avery Dennison AVY, 0.64 %
+Glendale, CA
+Chemicals
+428.    
+NetApp NTAP, 2.97 %
+Sunnyvale, CA
+Computer Peripherals
+429.    
+iHeartMedia IHRT, 7.94 %
+San Antonio, TX
+Entertainment
+430.    
+Discovery Communications DISCA, -1.05 %
+Silver Spring, MD
+Entertainment
+431.    
+Harley-Davidson HOG, 0.94 %
+Milwaukee, WI
+Transportation Equipment
+432.    
+Sanmina SANM, -0.58 %
+San Jose, CA
+Semiconductors and Other Electronic Components
+433.    
+Trinity Industries TRN, -22.02 %
+Dallas, TX
+Transportation Equipment
+434.    
+J.B. Hunt Transport Services JBHT, -0.78 %
+Lowell, AR
+Trucking, Truck Leasing
+435.    
+Charles Schwab SCHW, 1.16 %
+San Francisco, CA
+Securities
+436.    
+Erie Insurance Group 
+Erie, PA
+Insurance: Property and Casualty (Stock)
+437.    
+Dr Pepper Snapple Group DPS, 0.67 %
+Plano, TX
+Beverages
+438.    
+Ameren AEE, -1.47 %
+St. Louis, MO
+Utilities: Gas and Electric
+439.    
+Mattel MAT, 1.02 %
+El Segundo, CA
+Toys, Sporting Goods
+440.    
+Laboratory Corp. of America LH, 0.08 %
+Burlington, NC
+Health Care: Pharmacy and Other Services
+441.    
+TEGNA TGNA, 0.97 %
+McLean, VA
+Publishing, Printing
+442.    
+Starwood Hotels & Resorts HOT, 1.38 %
+Stamford, CT
+Hotels, Casinos, Resorts
+443.    
+General Cable BGC, 1.72 %
+Highland Heights, KY
+Electronics, Electrical Equip.
+444.    
+A-Mark Precious Metals AMRK, -0.65 %
+Santa Monica, CA
+zMiscellaneous
+445.    
+Graybar Electric 
+St. Louis, MO
+Wholesalers: Diversified
+446.    
+Energy Future Holdings 
+Dallas, TX
+Energy
+447.    
+HRG Group HRG, 2.00 %
+New York, NY
+Household and Personal Products
+448.    
+MRC Global MRC, -3.08 %
+Houston, TX
+Oil and Gas Equipment, Services
+449.    
+Spectra Energy SE, -1.65 %
+Houston, TX
+Pipelines
+450.    
+Asbury Automotive Group ABG, -0.48 %
+Duluth, GA
+Automotive Retailing, Services
+451.    
+Packaging Corp. of America PKG, -4.26 %
+Lake Forest, IL
+Packaging, Containers
+452.    
+Windstream Holdings WIN, 4.48 %
+Little Rock, AR
+Telecommunications
+453.    
+PulteGroup PHM, -0.42 %
+Atlanta, GA
+Homebuilders
+454.    
+JetBlue Airways JBLU, 0.28 %
+Long Island City, NY
+Airlines
+455.    
+Newell Rubbermaid NWL, -0.11 %
+Atlanta, GA
+Home Equipment, Furnishings
+456.    
+Con-way 
+Ann Arbor, MI
+Transportation and Logistics
+457.    
+Calumet Specialty Products Partners CLMT, -11.46 %
+Indianapolis, IN
+Petroleum Refining
+458.    
+Expedia EXPE, 1.12 %
+Bellevue, WA
+Internet Services and Retailing
+459.    
+American Financial Group AFG, 0.27 %
+Cincinnati, OH
+Insurance: Property and Casualty (Stock)
+460.    
+Tractor Supply TSCO, 0.12 %
+Brentwood, TN
+Specialty Retailers: Other
+461.    
+United Rentals URI, -2.95 %
+Stamford, CT
+Miscellaneous
+462.    
+Ingredion INGR, -0.49 %
+Westchester, IL
+Food Production
+463.    
+Navient NAVI, -2.07 %
+Wilmington, DE
+Diversified Financials
+464.    
+MeadWestvaco 
+Richmond, VA
+Packaging, Containers
+465.    
+AGL Resources GAS, 0.68 %
+Atlanta, GA
+Utilities: Gas and Electric
+466.    
+St. Jude Medical STJ, 0.79 %
+St. Paul, MN
+Medical Products and Equipment
+467.    
+J.M. Smucker SJM, 0.17 %
+Orrville, OH
+Food Consumer Products
+468.    
+Western Union WU, -0.11 %
+Englewood, CO
+Financial Data Services
+469.    
+Clorox CLX, 0.58 %
+Oakland, CA
+Household and Personal Products
+470.    
+Domtar UFS, -2.55 %
+Fort Mill, SC
+Forest and Paper Products
+471.    
+Kelly Services KELYA, 0.18 %
+Troy, MI
+Temporary Help
+472.    
+Old Republic International ORI, 0.06 %
+Chicago, IL
+Insurance: Property and Casualty (Stock)
+473.    
+Advanced Micro Devices AMD, 0.00 %
+Sunnyvale, CA
+Semiconductors and Other Electronic Components
+474.    
+Netflix NFLX, -1.41 %
+Los Gatos, CA
+Specialty Retailers: Other
+475.    
+Booz Allen Hamilton Holding BAH, 1.32 %
+McLean, VA
+Information Technology Services
+476.    
+Quintiles Transnational Holdings Q, 1.12 %
+Durham, NC
+Health Care: Pharmacy and Other Services
+477.    
+Wynn Resorts WYNN, -0.99 %
+Las Vegas, NV
+Hotels, Casinos, Resorts
+478.    
+Jones Lang LaSalle JLL, -2.03 %
+Chicago, IL
+Real estate
+479.    
+Regions Financial RF, 0.39 %
+Birmingham, AL
+Commercial Banks
+480.    
+CH2M Hill 
+Englewood, CO
+Engineering, Construction
+481.    
+Western & Southern Financial Group 
+Cincinnati, OH
+Insurance: Life, Health (Mutual)
+482.    
+Lithia Motors LAD, -1.05 %
+Medford, OR
+Automotive Retailing, Services
+483.    
+salesforce.com CRM, 0.71 %
+San Francisco, CA
+Computer Software
+484.    
+Alaska Air Group ALK, 0.41 %
+Seattle, WA
+Airlines
+485.    
+Host Hotels & Resorts HST, -1.70 %
+Bethesda, MD
+Real estate
+486.    
+Harman International Industries HAR, -2.80 %
+Stamford, CT
+Electronics, Electrical Equip.
+487.    
+Amphenol APH, 0.00 %
+Wallingford, CT
+Network and Other Communications Equipment
+488.    
+Realogy Holdings RLGY, 0.06 %
+Madison, NJ
+Real estate
+489.    
+Essendant USTR, 4.53 %
+Deerfield, IL
+Wholesalers: Electronics and Office Equipment
+490.    
+Hanesbrands HBI, -2.03 %
+Winston-Salem, NC
+Apparel
+491.    
+Kindred Healthcare KND, -0.22 %
+Louisville, KY
+Health Care: Medical Facilities
+492.    
+ARRIS Group ARRS, 5.39 %
+Suwanee, GA
+Network and Other Communications Equipment
+493.    
+Insight Enterprises NSIT, 0.58 %
+Tempe, AZ
+Wholesalers: Electronics and Office Equipment
+494.    
+Alliance Data Systems ADS, 3.51 %
+Plano, TX
+Financial Data Services
+495.    
+LifePoint Health LPNT, -2.08 %
+Brentwood, TN
+Health Care: Medical Facilities
+496.    
+Pioneer Natural Resources PXD, 1.34 %
+Irving, TX
+Mining, Crude-Oil Production
+497.    
+Wyndham Worldwide WYN, 0.67 %
+Parsippany, NJ
+Hotels, Casinos, Resorts
+498.    
+Owens Corning OC, 1.96 %
+Toledo, OH
+Building Materials, Glass
+499.    
+Alleghany Y, -0.01 %
+New York, NY
+Insurance: Property and Casualty (Stock)
+500.    
+McGraw Hill Financial MHFI, 0.15 %
+New York, NY
+Financial Data Services
+501.    
+Big Lots BIG, -0.71 %
+Columbus, OH
+Specialty Retailers: Other
+502.    
+Northern Tier Energy NTI, 0.18 %
+Tempe, AZ
+Petroleum Refining
+503.    
+Hexion 
+Columbus, OH
+Chemicals
+504.    
+Markel MKL, 1.58 %
+Glen Allen, VA
+Insurance: Property and Casualty (Stock)
+505.    
+Noble Energy NBL, 2.30 %
+Houston, TX
+Mining, Crude-Oil Production
+506.    
+Leidos Holdings LDOS, -0.78 %
+Reston, VA
+Information Technology Services
+507.    
+Rockwell Collins COL, 1.03 %
+Cedar Rapids, IA
+Aerospace and Defense
+508.    
+Airgas ARG, 0.41 %
+Radnor, PA
+Wholesalers: Diversified
+509.    
+Sprague Resources SRLP, -2.60 %
+Portsmouth, NH
+Wholesalers: Diversified
+510.    
+YRC Worldwide YRCW, -4.06 %
+Overland Park, KS
+Trucking, Truck Leasing
+511.    
+Hanover Insurance Group THG, 0.86 %
+Worcester, MA
+Insurance: Property and Casualty (Stock)
+512.    
+Fiserv FISV, 0.34 %
+Brookfield, WI
+Financial Data Services
+513.    
+Lorillard 
+Greensboro, NC
+Tobacco
+514.    
+American Tire Distributors Holdings 
+Huntersville, NC
+Wholesalers: Diversified
+515.    
+ABM Industries ABM, 1.37 %
+New York, NY
+Diversified Outsourcing Services
+516.    
+Sonoco Products SON, 0.76 %
+Hartsville, SC
+Packaging, Containers
+517.    
+Harris HRS, 1.12 %
+Melbourne, FL
+Network and Other Communications Equipment
+518.    
+Telephone & Data Systems TDS, -5.25 %
+Chicago, IL
+Telecommunications
+519.    
+WEC Energy Group WEC, -0.14 %
+Milwaukee, WI
+Utilities: Gas and Electric
+520.    
+Linn Energy LINE, 5.22 %
+Houston, TX
+Mining, Crude-Oil Production
+521.    
+Raymond James Financial RJF, 1.50 %
+St. Petersburg, FL
+Securities
+522.    
+Berry Plastics Group BERY, 4.12 %
+Evansville, IN
+Packaging, Containers
+523.    
+Regency Energy Partners 
+Dallas, TX
+Oil and Gas Equipment, Services
+523.    
+SCANA SCG, -0.64 %
+Cayce, SC
+Utilities: Gas and Electric
+525.    
+Cincinnati Financial CINF, 0.14 %
+Fairfield, OH
+Insurance: Property and Casualty (Stock)
+526.    
+Atmos Energy ATO, -1.02 %
+Dallas, TX
+Utilities: Gas and Electric
+527.    
+Pepco Holdings POM, -1.01 %
+Washington, DC
+Utilities: Gas and Electric
+528.    
+Flowserve FLS, -4.08 %
+Irving, TX
+Industrial Machinery
+529.    
+Simon Property Group SPG, 0.10 %
+Indianapolis, IN
+Real estate
+530.    
+Constellation Brands STZ, -0.58 %
+Victor, NY
+Beverages
+531.    
+Quad/Graphics QUAD, -1.97 %
+Sussex, WI
+Publishing, Printing
+532.    
+Burlington Stores BURL, 1.80 %
+Burlington, NJ
+Specialty Retailers: Apparel
+533.    
+Neiman Marcus Group 
+Dallas, TX
+Specialty Retailers: Apparel
+534.    
+Bemis BMS, 0.04 %
+Neenah, WI
+Packaging, Containers
+535.    
+Coach COH, -1.35 %
+New York, NY
+Apparel
+536.    
+Continental Resources CLR, -4.38 %
+Oklahoma City, OK
+Mining, Crude-Oil Production
+537.    
+Ascena Retail Group ASNA, 0.13 %
+Mahwah, NJ
+Specialty Retailers: Apparel
+538.    
+Zoetis ZTS, -0.45 %
+Florham Park, NJ
+Pharmaceuticals
+539.    
+Orbital ATK OA, -0.17 %
+Dulles, VA
+Aerospace and Defense
+540.    
+Frontier Communications FTR, -2.64 %
+Stamford, CT
+Telecommunications
+541.    
+Levi Strauss 
+San Francisco, CA
+Apparel
+542.    
+SPX SPXC, -1.40 %
+Charlotte, NC
+Industrial Machinery
+543.    
+CF Industries Holdings CF, -3.99 %
+Deerfield, IL
+Chemicals
+544.    
+Michaels Cos. MIK, -2.62 %
+Irving, TX
+Specialty Retailers: Other
+545.    
+M&T Bank Corp. MTB, 0.84 %
+Buffalo, NY
+Commercial Banks
+546.    
+Rush Enterprises RUSHB, -2.37 %
+New Braunfels, TX
+Automotive Retailing, Services
+547.    
+Aleris 
+Cleveland, OH
+Metals
+548.    
+Nexeo Solutions Holdings 
+The Woodlands, TX
+Wholesalers: Diversified
+549.    
+Keurig Green Mountain GMCR, 1.04 %
+Waterbury, VT
+Beverages
+550.    
+Superior Energy Services SPN, -3.28 %
+Houston, TX
+Oil and Gas Equipment, Services
+551.    
+Williams-Sonoma WSM, -3.06 %
+San Francisco, CA
+Specialty Retailers: Other
+552.    
+Robert Half International RHI, -0.03 %
+Menlo Park, CA
+Temporary Help
+553.    
+Nvidia NVDA, 1.33 %
+Santa Clara, CA
+Semiconductors and Other Electronic Components
+554.    
+First American Financial FAF, -1.56 %
+Santa Ana, CA
+Insurance: Property and Casualty (Stock)
+555.    
+Zimmer Biomet Holdings ZBH, -0.32 %
+Warsaw, IN
+Medical Products and Equipment
+556.    
+MDU Resources Group MDU, -1.19 %
+Bismarck, ND
+Energy
+557.    
+Juniper Networks JNPR, 2.38 %
+Sunnyvale, CA
+Network and Other Communications Equipment
+558.    
+Arthur J. Gallagher AJG, -0.73 %
+Itasca, IL
+Diversified Financials
+559.    
+Colfax CFX, -2.20 %
+Annapolis Junction, MD
+Industrial Machinery
+560.    
+Cliffs Natural Resources CLF, -7.65 %
+Cleveland, OH
+Mining, Crude-Oil Production
+561.    
+Yahoo YHOO, 2.11 %
+Sunnyvale, CA
+Internet Services and Retailing
+562.    
+MasTec MTZ, -0.83 %
+Coral Gables, FL
+Engineering, Construction
+563.    
+Lam Research LRCX, 2.94 %
+Fremont, CA
+Semiconductors and Other Electronic Components
+564.    
+Axiall AXLL, -1.09 %
+Atlanta, GA
+Chemicals
+565.    
+Intercontinental Exchange ICE, 1.69 %
+Atlanta, GA
+Securities
+566.    
+Cintas CTAS, 0.36 %
+Cincinnati, OH
+Diversified Outsourcing Services
+567.    
+Coty COTY, -0.17 %
+New York, NY
+Household and Personal Products
+568.    
+CA CA, 2.88 %
+Islandia, NY
+Computer Software
+569.    
+Andersons ANDE, -1.82 %
+Maumee, OH
+Food Production
+570.    
+Valspar VAL, -1.57 %
+Minneapolis, MN
+Chemicals
+571.    
+Northern Trust NTRS, 0.51 %
+Chicago, IL
+Commercial Banks
+572.    
+Intuit INTU, 0.75 %
+Mountain View, CA
+Computer Software
+573.    
+Tutor Perini TPC, -1.35 %
+Sylmar, CA
+Engineering, Construction
+574.    
+Polaris Industries PII, -0.59 %
+Medina, MN
+Transportation Equipment
+575.    
+Hospira 
+Lake Forest, IL
+Pharmaceuticals
+576.    
+FM Global 
+Johnston, RI
+Insurance: Property and Casualty (Stock)
+577.    
+NVR NVR, 0.77 %
+Reston, VA
+Homebuilders
+578.    
+Liberty Media LMCA, 1.71 %
+Englewood, CO
+Entertainment
+579.    
+Edgewell Personal Care EPC, -0.86 %
+St. Louis, MO
+Household and Personal Products
+580.    
+Bloomin' Brands BLMN, 1.63 %
+Tampa, FL
+Food Services
+581.    
+Avaya 
+Santa Clara, CA
+Network and Other Communications Equipment
+582.    
+Westlake Chemical WLK, -3.67 %
+Houston, TX
+Chemicals
+583.    
+Hyatt Hotels H, 4.90 %
+Chicago, IL
+Hotels, Casinos, Resorts
+584.    
+Mead Johnson Nutrition MJN, 0.17 %
+Glenview, IL
+Food Consumer Products
+585.    
+Activision Blizzard ATVI, 4.57 %
+Santa Monica, CA
+Computer Software
+586.    
+Protective Life 
+Birmingham, AL
+Insurance: Life, Health (stock)
+587.    
+Envision Healthcare Holdings EVHC, 0.38 %
+Greenwood Village, CO
+Health Care: Pharmacy and Other Services
+588.    
+Fortune Brands Home & Security FBHS, -0.06 %
+Deerfield, IL
+Home Equipment, Furnishings
+589.    
+RPM International RPM, 1.37 %
+Medina, OH
+Chemicals
+590.    
+VWR VWR, 0.78 %
+Radnor, PA
+Wholesalers: Diversified
+591.    
+LPL Financial Holdings LPLA, 0.59 %
+Boston, MA
+Securities
+592.    
+KeyCorp KEY, 0.56 %
+Cleveland, OH
+Commercial Banks
+593.    
+Swift Transportation SWFT, -1.90 %
+Phoenix, AZ
+Trucking, Truck Leasing
+594.    
+Alpha Natural Resources ANR
+Bristol, VA
+Mining, Crude-Oil Production
+595.    
+Hasbro HAS, -0.28 %
+Pawtucket, RI
+Toys, Sporting Goods

@@ -1,0 +1,349 @@
+<div class="container-fluid">
+
+    <h3 class="mb-4">
+        Industry Classification Master
+    </h3>
+
+    <ul class="nav nav-tabs" id="sectorTabs">
+
+        <li class="nav-item">
+            <a class="nav-link active"
+               href="#macroSector"
+               data-toggle="tab">
+                Macro Economic Sector
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               href="#sector"
+               data-toggle="tab">
+                Sector
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               href="#industry"
+               data-toggle="tab">
+                Industry
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               href="#basicIndustry"
+               data-toggle="tab">
+                Basic Industry
+            </a>
+        </li>
+
+    </ul>
+
+    <div class="tab-content mt-3">
+
+        <!-- Macro Economic Sector -->
+        <div class="tab-pane fade show active"
+             id="macroSector">
+
+            <div class="card card-dark">
+
+                <div class="card-body">
+
+                    <div class="form-group">
+
+                        <label>
+                            Macro Economic Sector
+                        </label>
+
+                        <input
+                            type="text"
+                            id="txtMacroSector"
+                            class="form-control">
+
+                    </div>
+
+                    <button
+                        id="btnAddMacroSector"
+                        class="btn btn-success">
+
+                        Create
+
+                    </button>
+
+                    <hr>
+
+                    <table
+                        class="table table-dark table-striped">
+
+                        <thead>
+
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody
+                            id="macroSectorTable">
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Sector -->
+        <div class="tab-pane fade"
+             id="sector">
+
+            <div class="card card-dark">
+
+                <div class="card-body">
+
+                    <div class="form-group">
+
+                        <label>
+                            Macro Economic Sector
+                        </label>
+
+                        <select
+                            id="ddlMacroSector"
+                            class="form-control">
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Sector Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="txtSector"
+                            class="form-control">
+
+                    </div>
+
+                    <button
+                        id="btnAddSector"
+                        class="btn btn-success">
+
+                        Create
+
+                    </button>
+                    <hr>
+                    <div class="mt-4">
+                        <h5>Existing Sectors</h5>
+
+                        <table
+                            id="tblSector"
+                            class="table table-dark table-striped table-hover">
+
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Sector Name</th>
+                                    <th>Macro Economic Sector</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tblSectorBody">
+                            </tbody>
+
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Industry -->
+        <div class="tab-pane fade"
+             id="industry">
+
+            <div class="card card-dark">
+
+                <div class="card-body">
+                    <div class="form-group">
+
+                        <label>
+                            Macro Economic Sector
+                        </label>
+
+                        <select
+                            id="ddlMacroSector2"
+                            class="form-control">
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Sector
+                        </label>
+
+                        <select
+                            id="ddlSector"
+                            class="form-control">
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Industry Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="txtIndustry"
+                            class="form-control">
+
+                    </div>
+
+                    <button
+                        id="btnAddIndustry"
+                        class="btn btn-success">
+
+                        Create
+
+                    </button>
+                    <hr>
+                    <div class="mt-4">
+                        <h5>Existing Industries</h5>
+
+                        <table
+                            class="table table-dark table-striped table-hover">
+
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Industry</th>
+                                    <th>Sector</th>
+                                    <th>Macro Economic Sector</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tblIndustryBody">
+                            </tbody>
+
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Basic Industry -->
+        <div class="tab-pane fade"
+             id="basicIndustry">
+
+            <div class="card card-dark">
+
+                <div class="card-body">
+
+                    <div class="form-group">
+
+                        <label>
+                            Macro Economic Sector
+                        </label>
+
+                        <select
+                            id="ddlMacroSector3"
+                            class="form-control">
+                        </select>
+
+                    </div>
+                    
+                    <div class="form-group">
+
+                        <label>
+                            Sector
+                        </label>
+
+                        <select
+                            id="ddlSector1"
+                            class="form-control">
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Industry
+                        </label>
+
+                        <select
+                            id="ddlIndustry"
+                            class="form-control">
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>
+                            Basic Industry
+                        </label>
+
+                        <input
+                            type="text"
+                            id="txtBasicIndustry"
+                            class="form-control">
+
+                    </div>
+
+                    <button
+                        id="btnAddBasicIndustry"
+                        class="btn btn-success">
+
+                        Create
+
+                    </button>
+                    <hr>
+                    <div class="mt-4">
+                        <h5>Existing Basic Industries</h5>
+
+                        <table
+                            class="table table-dark table-striped table-hover">
+
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Basic Industry</th>
+                                    <th>Industry</th>
+                                    <th>Sector</th>
+                                    <th>Macro Economic Sector</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tblBasicIndustryBody">
+                            </tbody>
+
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

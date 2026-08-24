@@ -1,0 +1,56 @@
+<body class="bg-dark text-white">
+
+<nav class="navbar navbar-dark bg-dark border-bottom">
+    <span class="navbar-brand">
+        Stocks
+    </span>
+</nav>
+
+<div class="container-fluid">
+
+    <ul class="nav nav-tabs mt-3">
+
+        <li class="nav-item">
+            <a class="nav-link active"
+               href="#"
+               onclick="loadView('dashboard')">
+               Dashboard
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               href="#"
+               onclick="loadView('prediction')">
+               Prediction
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               href="#"
+               onclick="loadView('screener')">
+               Screener
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               href="#"
+               onclick="loadView('backtest')">
+               Backtest
+            </a>
+        </li>
+
+    </ul>
+
+    <div id="contentArea"
+         class="mt-4">
+
+    </div>
+
+</div>
+
+<script src="js/router.js"></script>
+
+</body>

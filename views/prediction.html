@@ -1,0 +1,77 @@
+<script src="js/api.js"></script>
+<script src="js/prediction.js"></script>
+
+<div class="container-fluid">
+
+    <h3>Prediction</h3>
+
+    <div class="row mt-3">
+
+        <!-- Input Panel -->
+        <div class="col-md-4">
+
+            <div class="card card-dark">
+
+                <div class="card-header">
+                    Inputs
+                </div>
+
+                <div class="card-body">
+
+                    <label>Select Stock</label>
+
+                    <select id="stockDropdown"
+                            class="form-control">
+
+                        <option>
+                            Loading...
+                        </option>
+
+                    </select>
+
+                    <button id="btnPrediction"
+                            class="btn btn-success btn-block mt-3">
+
+                        Predict
+
+                    </button>
+
+                    <button id="btnUpdate"
+                            class="btn btn-warning btn-block mt-2">
+
+                        Update Stock Data
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Result Panel -->
+        <div class="col-md-8">
+
+            <div class="card card-dark">
+
+                <div class="card-header">
+                    Result
+                </div>
+
+                <div class="card-body">
+
+                    <div id="result">
+
+                        Select a stock and click Predict
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

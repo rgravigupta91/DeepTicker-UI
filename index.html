@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Stocks Dashboard</title>
+
+        <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+
+        <link rel="stylesheet"
+            href="css/common.css">
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+    </head>
+
+    <body>
+
+        <!-- Top Navbar -->
+        <nav class="navbar navbar-dark bg-dark border-bottom">
+            <button class="btn btn-outline-light"
+                    onclick="toggleSidebar()">
+                ☰
+            </button>
+
+            <span class="navbar-brand mb-0 h1">
+                <span style="color: #037508;">| R</span>avi
+            </span>
+        </nav>
+
+        <div class="d-flex">
+
+            <!-- Sidebar -->
+            <div id="sidebar" class="sidebar">
+
+                <a href="#" onclick="loadView('dashboard')">
+                    📊 <span class="menu-text">Dashboard</span>
+                </a>
+
+                <a href="#" onclick="loadView('prediction')">
+                    🔮 <span class="menu-text">Prediction</span>
+                </a>
+
+                <a href="#">
+                    🔍 <span class="menu-text">Screener</span>
+                </a>
+
+                <a href="#">
+                    📈 <span class="menu-text">Backtest</span>
+                </a>
+
+                <!-- Data Management Menu -->
+                <a href="#"
+                onclick="toggleDataMenu()">
+
+                    🗄 <span class="menu-text">Data Management ▼</span>
+
+                </a>
+
+                <div id="dataSubMenu" class="submenu">
+
+                    <a href="#"
+                    onclick="loadView('data/add-stock')">
+
+                        ➕ <span class="menu-text">Add New Stock</span>
+
+                    </a>
+
+                    <a href="#"
+                    onclick="loadView('data/update-prices')">
+
+                        🔄 <span class="menu-text">Update Daily Prices</span>
+
+                    </a>
+
+                    <a href="#"
+                    onclick="loadView('data/excel-upload')">
+
+                        📁 <span class="menu-text">Excel Upload</span>
+
+                    </a>
+                    
+                    <a href="#"
+                    onclick="loadView('data/create-sector')">
+
+                        📋 <span class="menu-text">Create Sector</span>
+
+                    </a>
+
+                    <a href="#"
+                    onclick="loadView('data/data-health')">
+
+                        📋 <span class="menu-text">Data Health</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Main Content -->
+            <div id="contentArea"
+                class="content-area">
+
+            </div>
+
+        </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/prediction.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/sector-master.js"></script>
+    <script src="js/stocks.js"></script>
+
+        <div id="toastContainer"
+            class="toast-container">
+        </div>
+    </body>
+
+</html>
