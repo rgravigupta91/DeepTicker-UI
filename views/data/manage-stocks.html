@@ -1,0 +1,775 @@
+<div class="container-fluid">
+
+    <!-- ===================================================== -->
+    <!-- PAGE HEADER                                           -->
+    <!-- ===================================================== -->
+
+    <h3>Manage Stocks</h3>
+
+
+    <!-- ===================================================== -->
+    <!-- TABS                                                  -->
+    <!-- ===================================================== -->
+
+    <ul class="nav nav-tabs mt-3" id="stockTabs" role="tablist">
+
+        <li class="nav-item">
+            <a class="nav-link active"
+               id="new-tab"
+               data-toggle="tab"
+               href="#newStock"
+               role="tab"
+               aria-controls="newStock"
+               aria-selected="true">
+
+                New
+
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               id="existing-tab"
+               data-toggle="tab"
+               href="#existingStock"
+               role="tab"
+               aria-controls="existingStock"
+               aria-selected="false">
+
+                Existing
+
+            </a>
+        </li>
+
+    </ul>
+
+
+    <!-- ===================================================== -->
+    <!-- TAB CONTENT                                           -->
+    <!-- ===================================================== -->
+
+    <div class="tab-content mt-3">
+
+
+        <!-- ================================================= -->
+        <!-- NEW STOCK TAB                                     -->
+        <!-- ================================================= -->
+
+        <div class="tab-pane fade show active"
+             id="newStock"
+             role="tabpanel"
+             aria-labelledby="new-tab">
+
+
+            <!-- ============================================= -->
+            <!-- BASIC STOCK INFORMATION                       -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>Basic Stock Information</strong>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-4">
+
+                            <div class="form-group">
+
+                                <label>ISIN</label>
+
+                                <input
+                                    type="text"
+                                    id="txtISIN"
+                                    class="form-control">
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-4">
+
+                            <div class="form-group">
+
+                                <label>Stock Name</label>
+
+                                <input
+                                    type="text"
+                                    id="txtStockName"
+                                    class="form-control">
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-4">
+
+                            <div class="form-group">
+
+                                <label>Listing Date</label>
+
+                                <input
+                                    type="date"
+                                    id="txtListingDate"
+                                    class="form-control">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- STOCK EXCHANGE & TRADING CODES                -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>
+                        Stock Exchange &amp; Trading Codes
+                    </strong>
+                </div>
+
+                <div class="card-body">
+
+
+                    <!-- Exchange / Code Table -->
+
+                    <div class="table-responsive">
+
+                        <table class="table table-sm">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>
+                                        Stock Exchange
+                                    </th>
+
+                                    <th>
+                                        Stock Code
+                                    </th>
+
+                                    <th style="width: 100px;">
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="stockExchangeTableBody">
+
+                                <!-- Dynamic rows -->
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- Add Exchange / Code -->
+
+                    <div class="row align-items-end mt-3">
+
+                        <div class="col-md-5">
+
+                            <div class="form-group mb-0">
+
+                                <label>
+                                    Stock Exchange
+                                </label>
+
+                                <select
+                                    id="ddlNewStockExchange"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-5">
+
+                            <div class="form-group mb-0">
+
+                                <label>
+                                    Stock Code
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="txtNewStockCode"
+                                    class="form-control">
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-2">
+
+                            <button
+                                type="button"
+                                id="btnAddStockExchange"
+                                class="btn btn-secondary w-100">
+
+                                Add Exchange
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- STOCK CLASSIFICATION                          -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>
+                        Stock Classification
+                    </strong>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-3">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Macro Economic Sector
+                                </label>
+
+                                <select
+                                    id="ddlMacroEconomicSector"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-3">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Sector
+                                </label>
+
+                                <select
+                                    id="ddlSector"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-3">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Industry
+                                </label>
+
+                                <select
+                                    id="ddlIndustry"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-3">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Basic Industry
+                                </label>
+
+                                <select
+                                    id="ddlBasicIndustry"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- STOCK STATUS                                   -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>
+                        Stock Status
+                    </strong>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-6">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Trading Status
+                                </label>
+
+                                <select
+                                    id="ddlTradingStatus"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-6">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Stock Status
+                                </label>
+
+                                <select
+                                    id="ddlStockStatus"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- NEW STOCK ACTION                              -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-body">
+
+                    <button
+                        type="button"
+                        id="btnSaveStock"
+                        class="btn btn-success float-right">
+
+                        Add Stock
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================================================= -->
+        <!-- EXISTING STOCK TAB                                -->
+        <!-- ================================================= -->
+
+        <div class="tab-pane fade"
+             id="existingStock"
+             role="tabpanel"
+             aria-labelledby="existing-tab">
+
+
+            <!-- ============================================= -->
+            <!-- SELECT STOCK                                   -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>
+                        Select Existing Stock
+                    </strong>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-6">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Stock
+                                </label>
+
+                                <select
+                                    id="ddlExistingStock"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- BASIC STOCK INFORMATION                       -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>
+                        Basic Stock Information
+                    </strong>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-4">
+
+                            <div class="form-group">
+
+                                <label>
+                                    ISIN
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="txtExistingISIN"
+                                    class="form-control"
+                                    readonly>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-4">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Stock Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="txtExistingStockName"
+                                    class="form-control">
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-4">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Listing Date
+                                </label>
+
+                                <input
+                                    type="date"
+                                    id="txtExistingListingDate"
+                                    class="form-control">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- STOCK EXCHANGE & TRADING CODES                -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>
+                        Stock Exchange &amp; Trading Codes
+                    </strong>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="table-responsive">
+
+                        <table class="table table-sm">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>
+                                        Stock Exchange
+                                    </th>
+
+                                    <th>
+                                        Stock Code
+                                    </th>
+
+                                    <th style="width: 100px;">
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="existingStockExchangeTableBody">
+
+                                <!-- Dynamic rows -->
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- STOCK CLASSIFICATION                          -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>
+                        Stock Classification
+                    </strong>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-3">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Macro Economic Sector
+                                </label>
+
+                                <select
+                                    id="ddlExistingMacroEconomicSector"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-3">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Sector
+                                </label>
+
+                                <select
+                                    id="ddlExistingSector"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-3">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Industry
+                                </label>
+
+                                <select
+                                    id="ddlExistingIndustry"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-3">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Basic Industry
+                                </label>
+
+                                <select
+                                    id="ddlExistingBasicIndustry"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- STOCK STATUS                                   -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-header">
+                    <strong>
+                        Stock Status
+                    </strong>
+                </div>
+
+                <div class="card-body">
+
+                    <div class="row">
+
+                        <div class="col-md-6">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Trading Status
+                                </label>
+
+                                <select
+                                    id="ddlExistingTradingStatus"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-6">
+
+                            <div class="form-group">
+
+                                <label>
+                                    Stock Status
+                                </label>
+
+                                <select
+                                    id="ddlExistingStockStatus"
+                                    class="form-control">
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ============================================= -->
+            <!-- UPDATE ACTION                                  -->
+            <!-- ============================================= -->
+
+            <div class="card card-dark mb-3">
+
+                <div class="card-body">
+
+                    <button
+                        type="button"
+                        id="btnUpdateStock"
+                        class="btn btn-primary float-right">
+
+                        Update Stock
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

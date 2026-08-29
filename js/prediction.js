@@ -78,22 +78,15 @@ async function predictStock()
 
 async function updateSelectedStock()
 {
-    const isin =
-        document.getElementById(
-            "stockDropdown"
-        ).value;
+    const isin = document.getElementById( "stockDropdown" ).value;
 
     if (!isin)
     {
-        alert(
-            "Please select a stock"
-        );
+        alert( "Please select a stock" );
         return;
     }
 
-    await updateStock(
-        isin
-    );
+    await updateStockAPI( isin );
 
     showToast("Stock Updated");
 }

@@ -1,33 +1,35 @@
+const VIEW_NAME = {
+    DASHBOARD: "dashboard",
+    PREDICTION: "prediction",
+    DATA_CREATE_SECTOR: "data/create-sector"
+}
 async function loadView(viewName)
 {
     try
     {
-        console.log("Loading View:", viewName);
-        const response =
-            await fetch(
-                `views/${viewName}.html`
-            );
-
-        const html =
-            await response.text();
-
+        html = await loadViewAPI(viewName);
         document
             .getElementById("contentArea")
             .innerHTML = html;
-        
         switch (viewName)
         {
-            case "prediction":
+            case VIEW_NAME.DASHBOARD:
+                //loadDashboardPage();
+                break;
+            case VIEW_NAME.PREDICTION:
                 loadPredictionPage();
                 break;
-            case "data/create-sector":
+            case VIEW_NAME.DATA_CREATE_SECTOR:
                 loadSectorMasterPage();
                 break;
             case "data/update-prices":
-                //loadSectorMasterPage();
+                loadStocksPage();
                 break;
             case "data/add-stock":
                 loadAddStockPage();
+                break;
+            case "data/manage-stocks":
+                loadManageStocksPage();
                 break;
         }
     }

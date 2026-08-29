@@ -59,10 +59,11 @@ function showToast(
     }, duration + 1000);
 }
 
-function loadCorrespondingSectors(macroSectordropdownId, sectorDropdownId) {
+async function loadCorrespondingSectors(macroSectordropdownId, sectorDropdownId) {
     const macroSectorId = parseInt(document.getElementById(macroSectordropdownId).value);
+    const sectors = await getSectors();
     const filteredData =
-    sectorData.filter(
+    sectors.filter(
         x => x.MacroEconomicSectorId === macroSectorId
     );
 
@@ -79,5 +80,12 @@ function loadCorrespondingIndustry(sectorDropdownId, industryDropdownId) {
     addDropDownValues( industryDropdownId, filteredData, "IndustryId", "Name" );
 }
 
-function loadCorrespondingBasicIndustry(){
+function loadCorrespondingBasicIndustry(industryDropdownId, basicIndustryDropdownId) {
+    const industryId = parseInt(document.getElementById(industryDropdownId).value);
+    const filteredData =
+    basicIndustryData.filter(
+        x => x.IndustryId === industryId
+    );
+
+    addDropDownValues( basicIndustryDropdownId, filteredData, "BasicIndustryId", "Name" );
 }

@@ -1,42 +1,17 @@
-const API_BASE =
-    "http://127.0.0.1:8000";
+/******************** Backend Service Calls *************************/
+/* Constants */
+const API_BASE = "http://127.0.0.1:8000";
 
-async function getStocks()
+/******************** Master Data Get Calls *************************/
+async function getStocksAPI(isin = null)
 {
-    const response =
-        await fetch(
-            `${API_BASE}/StockCode`
-        );
+    let url = `${API_BASE}/StockCode`;
 
-    return await response.json();
-}
+    if (isin){
+        url += `/${isin}`;
+    }
+    const response = await fetch(url);
 
-async function getPrediction(isin)
-{
-    const response =
-        await fetch(
-            `${API_BASE}/GetStockPrice/${isin}`
-        );
-
-    return await response.json();
-}
-
-async function updateStock(isin)
-{
-    const response =
-        await fetch(
-            `${API_BASE}/update/${isin}`
-        );
-
-    return await response.json();
-}
-
-async function updateAllStocksAPI()
-{
-    const response =
-        await fetch(
-            `${API_BASE}/update`
-        );
     return await response.json();
 }
 
@@ -97,6 +72,81 @@ async function getBasicIndustriesAPI(){
     }
     return await response.json();
 }
+
+async function getStockExchangeAPI(){
+    const response =
+        await fetch(
+            `${API_BASE}/StockExchange`
+        );
+    if (!response.ok)
+    {
+        throw new Error(
+            "Failed to load Stock Exchanges"
+        );
+    }
+    return await response.json();
+}
+
+async function getStockStatusAPI(){
+    const response =
+        await fetch(
+            `${API_BASE}/StockStatus`
+        );
+    if (!response.ok)
+    {
+        throw new Error(
+            "Failed to load Stock Statuses"
+        );
+    }
+    return await response.json();
+}
+
+async function getStockTradingStatusAPI(){
+    const response =
+        await fetch(
+            `${API_BASE}/StockTradingStatus`
+        );
+    if (!response.ok)
+    {
+        throw new Error(
+            "Failed to load Stock Trading Statuses"
+        );
+    }
+    return await response.json();
+}
+
+/******************** Prediction and Update Calls *************************/
+async function getPrediction(isin)
+{
+    const response =
+        await fetch(
+            `${API_BASE}/GetStockPrice/${isin}`
+        );
+
+    return await response.json();
+}
+
+/******************** Update Calls *************************/
+async function updateStockAPI(isin)
+{   
+    const response =
+        await fetch(
+            `${API_BASE}/update/${isin}`
+        );
+
+    return await response.json();
+}
+
+async function updateAllStocksAPI()
+{   alert("Updating all stocks. This may take a while. Please wait...");
+    const response =
+        await fetch(
+            `${API_BASE}/update`
+        );
+    return await response.json();
+}
+
+/******************** Create Calls *************************/
 
 async function createMacroEconomicSectorAPI(macroEconomicSectorName){
     try
@@ -226,7 +276,6 @@ async function createIndustryAPI(industryName, sectorId){
 }
 
 async function createBasicIndustryAPI(basicIndustryName, industryId){
-    alert(`Creating Basic Industry: ${basicIndustryName} under Industry ID: ${industryId}`);
     try
     {   
         const response =
@@ -266,4 +315,15 @@ async function createBasicIndustryAPI(basicIndustryName, industryId){
     catch(error){
         showToast(error,'error');
     }
+}
+
+
+/*************** Client Side View Loading API ***************/
+async function loadViewAPI(viewName)
+{
+    const response =
+        await fetch(
+            `views/${viewName}.html`
+        );
+    return await response.text();
 }

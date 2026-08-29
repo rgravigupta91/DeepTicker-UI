@@ -1,14 +1,6 @@
-var macroEconomicSectorData;
-var sectorData;
-var industryData;
-var basicIndustryData;
-
 async function loadStocksPage()
-{
-
-    showToast("Upload Daily Prices Page Loaded", "info");
+{   
     const button   = document.getElementById("updateAllStocksButton");
-
     button.onclick  = updateAllStocks;
 }
 
@@ -31,25 +23,18 @@ async function updateAllStocks()
 
 async function loadAddStockPage()
 {
-    showToast("Add Stock Page Loaded", "info");
 
-    macroEconomicSectorData = await getMacroEconomicSectorsAPI();
-    sectorData = await getSectorsAPI();
-    industryData = await getIndustriesAPI()
-    basicIndustryData = await getBasicIndustriesAPI();
+    macroEconomicSectorData = await getMacroEconomicSectors();
+    sectorData = await getSectors();
+    industryData = await getIndustries()
+    basicIndustryData = await getBasicIndustries();
 
-/*    await loadMacroEconomicSectors();
-    await loadSectors();
-    await loadIndustry();
-    await loadBasicIndustry(); */
-
-    
     addDropDownValues( "ddlMacroEconomicSector", macroEconomicSectorData, "MacroEconomicSectorId", "Name" );
     addDropDownValues( "ddlSector", sectorData, "SectorId", "Name" );
     addDropDownValues( "ddlIndustry", industryData, "IndustryId", "Name" );
     addDropDownValues( "ddlBasicIndustry", basicIndustryData, "BasicIndustryId", "Name" );
 
-    const button   = document.getElementById("addStockButton1");
+    const button   = document.getElementById("btnSaveStock");
     button.onclick = addStock;
 }
 
